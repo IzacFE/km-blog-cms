@@ -1,5 +1,5 @@
 ---
-title: "Dasar-Dasar Akuarium Reef: Apa Saja yang Dibutuhkan untuk Memulai"
+title: "Dasar-Dasar Reeftank: Apa Saja yang Dibutuhkan untuk Memulai"
 date: 2026-11-01
 category: Panduan Pemula
 tags: [reef-tank, pemula, setup, siklus-nitrogen]
@@ -8,7 +8,8 @@ thumbnail: reeftank.jpeg
 lang: id
 slug: reef-tank-basics-id
 ---
-Akuarium reef adalah potongan kecil laut di dalam rumah: karang hidup, invertebrata, dan ikan yang hidup bersama dalam air laut yang seimbang. Persiapannya lebih banyak dibanding akuarium air tawar, tapi dengan peralatan yang tepat dan sedikit kesabaran, ini sangat bisa dilakukan. Panduan ini membahas hal-hal pentingnya.
+
+Reeftank adalah potongan kecil laut di dalam rumah: karang hidup, invertebrata, dan ikan yang hidup bersama dalam air laut yang seimbang. Persiapannya lebih banyak dibanding akuarium air tawar, tapi dengan peralatan yang tepat dan sedikit kesabaran, ini sangat bisa dilakukan. Panduan ini membahas hal-hal pentingnya.
 
 ## Mulai dengan Ukuran yang Tepat
 
@@ -47,11 +48,13 @@ Proses cycling biasanya memakan waktu 3–6 minggu. Uji air secara rutin, dan ma
 ## Pengujian dan Perawatan
 
 Parameter penting yang perlu diuji:
+
 - Alkalinitas, kalsium, dan magnesium ("Tiga Besar")
 - Nitrat dan fosfat
 - Salinitas dan suhu
 
 Rutinitas sederhana:
+
 - **Harian**: cek suhu, peralatan, dan pastikan hewan terlihat normal
 - **Mingguan**: uji parameter utama, bersihkan kaca, dan kosongkan gelas skimmer
 - **Setiap 1–2 minggu**: ganti 10–20% air
@@ -60,4 +63,4 @@ Gunakan [Kalkulator Kimia Air](/calculators/water-chemistry) untuk membandingkan
 
 ## Kuncinya Sabar
 
-Kebanyakan kegagalan akuarium reef datang dari terburu-buru: memasukkan hewan terlalu cepat, terlalu banyak sekaligus, atau mengejar angka sempurna dengan penyesuaian besar. Parameter yang stabil lebih penting daripada parameter yang sempurna. Pelan-pelan, rajin tes, dan nikmati melihat reef kamu tumbuh.
+Kebanyakan kegagalan Reeftank datang dari terburu-buru: memasukkan hewan terlalu cepat, terlalu banyak sekaligus, atau mengejar angka sempurna dengan penyesuaian besar. Parameter yang stabil lebih penting daripada parameter yang sempurna. Pelan-pelan, rajin tes, dan nikmati melihat reef kamu tumbuh.

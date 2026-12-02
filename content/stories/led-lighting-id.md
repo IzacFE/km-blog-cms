@@ -10,4 +10,4 @@ date: 2026-03-05
 lang: id
 ---
 
-Panduan lengkap pencahayaan LED untuk akuarium reef.
+Panduan lengkap pencahayaan LED untuk Reeftank.
