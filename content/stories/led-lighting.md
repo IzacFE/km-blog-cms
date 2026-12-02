@@ -4,7 +4,7 @@ description: Select the perfect LED lighting system for your corals with our com
 category: EQUIPMENT
 categoryColor: primary
 url: /blog/led-lighting
-thumbnail: /data/thumbnails/led-lighting.jpeg
+thumbnail: reeftank-lighting.jpeg
 featured: false
 date: 2026-03-05
 lang: en

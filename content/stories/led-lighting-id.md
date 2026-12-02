@@ -4,7 +4,7 @@ description: Pilih sistem pencahayaan LED yang sempurna untuk karang kamu dengan
 category: PERALATAN
 categoryColor: primary
 url: /blog/led-lighting-id
-thumbnail: /data/thumbnails/led-lighting.jpeg
+thumbnail: reeftank-lighting.jpeg
 featured: false
 date: 2026-03-05
 lang: id

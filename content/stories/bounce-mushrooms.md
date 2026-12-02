@@ -4,7 +4,7 @@ description: Bounce mushroom corals are among the most eye-catching and sought-a
 category: REEF SCIENCE
 categoryColor: info
 url: /blog/bounce-mushroom-coral
-thumbnail: /data/thumbnails/bounce-mushrooms.jpeg
+thumbnail: bounce-mushrooms.jpeg
 featured: true
 date: 2026-10-25
 lang: en

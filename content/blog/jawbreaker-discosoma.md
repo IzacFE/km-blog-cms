@@ -4,8 +4,9 @@ date: 2026-10-20
 category: Reef Science
 tags: [coral, mushroom-coral, jawbreaker]
 author: Izac Aqsha
-thumbnail: /data/thumbnails/jawbreakers-mushrooms.jpeg
+thumbnail: jawbreakers-mushrooms.jpeg
 lang: en
+slug: jawbreaker-discosoma
 ---
 
 Jawbreaker mushrooms are one of the most recognizable and prized corals in the reef aquarium hobby. They belong to the Discosoma genus and are known for their incredible color patterns that resemble the popular jawbreaker candy.

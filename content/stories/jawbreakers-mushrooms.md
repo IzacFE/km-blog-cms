@@ -4,7 +4,7 @@ description: Jawbreaker mushrooms are one of the most recognizable and prized co
 category: REEF SCIENCE
 categoryColor: info
 url: /blog/jawbreaker-discosoma
-thumbnail: /data/thumbnails/jawbreakers-mushrooms.jpeg
+thumbnail: jawbreakers-mushrooms.jpeg
 featured: true
 date: 2026-10-20
 lang: en

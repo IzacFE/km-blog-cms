@@ -4,8 +4,9 @@ date: 2026-10-31
 category: Reef Science
 tags: [coral, soft-coral, zoanthids]
 author: Izac Aqsha
-thumbnail: /data/thumbnails/zoanthids.jpeg
+thumbnail: zoanthids.jpeg
 lang: en
+slug: zoanthids-flowers-of-the-sea
 ---
 
 Zoanthids, or what people like to call "Zoa", are a very popular soft coral that's very easy to take care of, with such vibrant colors that can make any reef tank look spectacular.

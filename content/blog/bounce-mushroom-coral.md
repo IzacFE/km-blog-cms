@@ -4,8 +4,9 @@ date: 2026-10-25
 category: Reef Science
 tags: [coral, mushroom-coral, bounce-mushroom]
 author: Izac Aqsha
-thumbnail: /data/thumbnails/bounce-mushrooms.jpeg
+thumbnail: bounce-mushrooms.jpeg
 lang: en
+slug: bounce-mushroom-coral
 ---
 
 Bounce mushroom corals are among the most eye-catching and sought-after corals in the reef aquarium hobby. What sets them apart is their distinctive bubble-like texture that seems to "bounce" light in all directions.

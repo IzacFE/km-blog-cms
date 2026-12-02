@@ -4,7 +4,7 @@ date: 2026-10-31
 category: Ilmu Karang
 tags: [karang, soft-coral, zoanthids]
 author: Izac Aqsha
-thumbnail: /data/thumbnails/zoanthids.jpeg
+thumbnail: zoanthids.jpeg
 lang: id
 slug: zoanthids-flowers-of-the-sea-id
 ---

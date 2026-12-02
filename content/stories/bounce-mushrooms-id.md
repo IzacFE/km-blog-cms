@@ -4,7 +4,7 @@ description: Bounce mushroom coral adalah salah satu karang paling memukau di ho
 category: ILMU KARANG
 categoryColor: info
 url: /blog/bounce-mushroom-coral-id
-thumbnail: /data/thumbnails/bounce-mushrooms.jpeg
+thumbnail: bounce-mushrooms.jpeg
 featured: true
 date: 2026-10-25
 lang: id

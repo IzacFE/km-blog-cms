@@ -4,7 +4,7 @@ date: 2026-10-20
 category: Ilmu Karang
 tags: [karang, jamur-laut, jawbreaker]
 author: Izac Aqsha
-thumbnail: /data/thumbnails/jawbreakers-mushrooms.jpeg
+thumbnail: jawbreakers-mushrooms.jpeg
 lang: id
 slug: jawbreaker-discosoma-id
 ---

@@ -4,7 +4,7 @@ description: Zoanthids, or what people like to call "Zoa", are a very popular so
 category: REEF SCIENCE
 categoryColor: info
 url: /blog/zoanthids-flowers-of-the-sea
-thumbnail: /data/thumbnails/zoanthids.jpeg
+thumbnail: zoanthids.jpeg
 featured: true
 date: 2026-10-31
 lang: en

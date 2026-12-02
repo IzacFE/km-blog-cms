@@ -4,7 +4,7 @@ date: 2026-10-25
 category: Ilmu Karang
 tags: [karang, jamur-laut, bounce-mushroom]
 author: Izac Aqsha
-thumbnail: /data/thumbnails/bounce-mushrooms.jpeg
+thumbnail: bounce-mushrooms.jpeg
 lang: id
 slug: bounce-mushroom-coral-id
 ---

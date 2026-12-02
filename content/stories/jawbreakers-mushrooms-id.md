@@ -4,7 +4,7 @@ description: Jawbreaker mushroom adalah salah satu karang yang paling mudah dike
 category: ILMU KARANG
 categoryColor: info
 url: /blog/jawbreaker-discosoma-id
-thumbnail: /data/thumbnails/jawbreakers-mushrooms.jpeg
+thumbnail: jawbreakers-mushrooms.jpeg
 featured: true
 date: 2026-10-20
 lang: id
